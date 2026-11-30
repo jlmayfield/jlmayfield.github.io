@@ -27,3 +27,5 @@ permalink: /teaching/COMP141/
 | 12 (11/9-11/13) | [LN08 - Secure Communications](/teaching/COMP141/LectureNotes/08_bandit_group_05/)  |  Bandit [13](https://overthewire.org/wargames/bandit/bandit14.html),[14](https://overthewire.org/wargames/bandit/bandit15.html), & [15](https://overthewire.org/wargames/bandit/bandit16.html) | [LN09 - Modern Cryptography](/teaching/COMP141/LectureNotes/09_cryptography)  |   |
 | 13 (11/16-11/20) | *Due: RQs for LN 8 & 9* *Due: Crypto Sheet a* | Crypto Sheet b. |   |   |
 | 14 (11/23-11/27) |  | **QUIZ: Encoding and Crypto** | **NO CLASS** | **NO CLASS**  |
+| 15 (11/30-12/4) | [AI](/teaching/COMP141/LectureNotes/10_ai_intro/) | [AI Intro](/teaching/COMP141/Assignments/ai_intro/) | | |
+| 16 (12/7-12/11) | | | | **FINAL: 3-6pm** |

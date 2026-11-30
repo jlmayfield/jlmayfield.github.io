@@ -25,3 +25,8 @@ permalink: /teaching/COMP161/
 | 10 (10/26-10/30) |  |  | Wargames Features and Use Cases   |   |
 | 11 (11/2-11/6) | |  | [Start Wargames Sim](https://classroom50.org/monmouth-college-cs/comp161-fa26/assignments/c161-wargames-sim/accept?k=4oes9c90)  |   |
 | 12 (11/9-11/13) |   |  |   |   |
+| 13 (11/16-11/20) | | | | |
+| 14 (11/23-11/27) | | | **NO CLASS** | **NO CLASS** |
+| 15 (11/30-12/4) |  | [AI](/teaching/COMP141/LectureNotes/10_ai_intro/)  | [AI Intro](/teaching/COMP141/Assignments/ai_intro/) | **WarGames Program Due** |
+| 16 (12/7-12/11) | | | | **NO CLASS** |
+|  | **12/14 - 3-6pm FINAL** | | | |
