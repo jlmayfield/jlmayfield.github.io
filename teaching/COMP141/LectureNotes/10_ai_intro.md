@@ -41,38 +41,37 @@ The
 
 ## A Very Brief Timeline of AI
 
-*A Logical Calculus of the Ideas Immanent in Nervous Activity.*, (McCulloch & Pitts, 1943)
-*Computing Machinery and Intelligence.* (Turing, 1950)
-*A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence (McCarthy, Minksky, and Shannon. 1955) [Agent]
-*The Perceptron: A Perceiving and Recognizing Automaton (Project PARA)*, (Frank Rosenblatt, 1957)
-*Learning representations by back-propagating errors.* (Rummelhart, Hinton & Williams, 1986)
-*A statistical approach to language translation." (Brown, et. al. , 1988)
-*Backpropagation Applied to Handwritten Zip Code Recognition." (LeCun, et. al., 1989)
-Deep Blue beats Kasparov (1997)
-*A Neural Probabilistic Language Model* (Bengio, et. al. 2000/2003)
-*Learning Multiple Layers of Representation* (Hinton, et. al. 2006)
-*Large-scale Deep Unsupervised Learning using Graphics Processors* (Raina, Madhavan, Ng, 2009)
-Watson wins Jeopardy! (2011)
-*Neural machine translation by jointly learning to align and translate.* (Bahdanau, Cho, and Bengio, 2014)
-AlphaGo beats Sedol (2016)
-*Attention Is All You Need.* (Vaswani, et. al, 2017)
-AlphaGoZero beats AlphaGo (2017)
-*BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding* (Devlin, et. al. 2018)
-*Improving Language Understanding by Generative Pre-Training* (Radford, et. al 2018)
-*Language Models are Few-Shot Learners.* (Brown, et.al 2020)
-*Training language models to follow instructions with human feedback* (Ouyant, et. al. 2022)
-
+* *A Logical Calculus of the Ideas Immanent in Nervous Activity.*, (McCulloch & Pitts, 1943)
+* *Computing Machinery and Intelligence.* (Turing, 1950)
+* *A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence (McCarthy, Minksky, and Shannon. 1955)[Agent]
+* *The Perceptron: A Perceiving and Recognizing Automaton (Project PARA)*, (Frank Rosenblatt, 1957)
+* *Learning representations by back-propagating errors.* (Rummelhart, Hinton & Williams, 1986)
+* *A statistical approach to language translation." (Brown, et. al. , 1988)
+* *Backpropagation Applied to Handwritten Zip Code Recognition." (LeCun, et. al., 1989)
+* Deep Blue beats Kasparov (1997)
+* *A Neural Probabilistic Language Model* (Bengio, et. al. 2000/2003)
+* *Learning Multiple Layers of Representation* (Hinton, et. al. 2006)
+* *Large-scale Deep Unsupervised Learning using Graphics Processors* (Raina, Madhavan, Ng, 2009)
+* Watson wins Jeopardy! (2011)
+* *Neural machine translation by jointly learning to align and translate.* (Bahdanau, Cho, and Bengio, 2014)
+* AlphaGo beats Sedol (2016)
+* *Attention Is All You Need.* (Vaswani, et. al, 2017)
+* AlphaGoZero beats AlphaGo (2017)
+* *BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding* (Devlin, et. al. 2018)
+* *Improving Language Understanding by Generative Pre-Training* (Radford, et. al 2018)
+* *Language Models are Few-Shot Learners.* (Brown, et.al 2020)
+* *Training language models to follow instructions with human feedback* (Ouyant, et. al. 2022)
 
 
 # Under the Hood of an AI
 
 
 * Tokens are the "coin of the realm"
-    * NYT Visual Explainer on Tokens [https://www.nytimes.com/interactive/2026/09/09/technology/ai-token-cost.html](https://www.nytimes.com/interactive/2026/09/09/technology/ai-token-cost.html)
+    * [NYT Visual Explainer on Tokens](https://www.nytimes.com/interactive/2026/09/09/technology/ai-token-cost.html)
 * Embeddings are the Machine Encoding of the *semantic* meaning of a token.
     * [Hugging Face Visual Explainer](https://huggingface.co/spaces/hesamation/primer-llm-embedding?section=what_are_embeddings?)
 * Current (11/26) LLMs are largely built on Transformers
-    * Cool Visual Explainer from Financial Times [https://ig.ft.com/generative-ai/](https://ig.ft.com/generative-ai/)
+    * [Cool Visual Explainer from Financial Times](https://ig.ft.com/generative-ai/)
 * Agents are More than an LLM
     * [LLM Powered Autonomous Agents](https://lilianweng.github.io/posts/2023-06-23-agent/)
     * *LLMs are the CPUs*
