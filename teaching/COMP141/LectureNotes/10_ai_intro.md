@@ -76,6 +76,7 @@ In technical computing work, we often turn to systems built with agentic coding 
 * Agents are More than the LLM. They are systems organized in a fashion similar to computers.
     * *LLMs are the CPUs* - They produce "intelligence" based on information stored in their context windows.
     * *Context Windows are the Memory*  --  Buffer/Array of *Tokens* fed to LLM
+    * *Files and databases are the Hard Drive* -- long term storage that can be added into context as/if needed
     * *Tools are the system calls and I/O peripherals* - The extend the basic abilities of the LLM
     * *The Agent-Loop is the Execution Runtime* - The Thought-Action-Observation Cycle
         * Thought - Break down problem (context) into steps. Make plans for each step. Plans include actions to take and which tools to use to achieve those actions.
