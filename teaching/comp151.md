@@ -1,8 +1,10 @@
 ---
 layout: page
-title: COMP151 - Introduction to Programming
+title: COMP151 - Introduction to Programming - Spring 2027
 permalink: /teaching/COMP151/
 ---
+
+**COMING SOON**
 
 ### Past Offerings
 

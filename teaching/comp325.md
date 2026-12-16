@@ -1,8 +1,10 @@
 ---
 layout: page
-title: COMP 325 - Organization of Programming Languages
+title: COMP 325 - Organization of Programming Languages - Spring 2027
 permalink: /teaching/COMP325/
 ---
+
+**COMING SOON**
 
 ### Past Offerings
 

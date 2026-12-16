@@ -1,8 +1,10 @@
 ---
 layout: page
-title: COMP 235 - Introduction to Systems Programming
+title: COMP 235 - Introduction to Systems Programming - Spring 2027
 permalink: /teaching/COMP235/
 ---
+
+**COMING SOON**
 
 ### Past Offerings
 
